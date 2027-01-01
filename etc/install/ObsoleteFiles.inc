@@ -249,3 +249,52 @@ usr/local/lib/samba4/private/libpyldb-util.cpython-311-private-samba.so
 usr/local/lib/samba4/private/libpytalloc-util.cpython-311-private-samba.so
 usr/local/lib/samba4/private/libsamba-net-join.cpython-311-private-samba.so
 usr/local/lib/samba4/private/libsamba-python.cpython-311-private-samba.so
+# 10951
+usr/local/lib/lighttpd/mod_access.so
+usr/local/lib/lighttpd/mod_alias.so
+usr/local/lib/lighttpd/mod_compress.so
+usr/local/lib/lighttpd/mod_evasive.so
+usr/local/lib/lighttpd/mod_evhost.so
+usr/local/lib/lighttpd/mod_expire.so
+usr/local/lib/lighttpd/mod_fastcgi.so
+usr/local/lib/lighttpd/mod_flv_streaming.so
+usr/local/lib/lighttpd/mod_indexfile.so
+usr/local/lib/lighttpd/mod_redirect.so
+usr/local/lib/lighttpd/mod_rewrite.so
+usr/local/lib/lighttpd/mod_scgi.so
+usr/local/lib/lighttpd/mod_secdownload.so
+usr/local/lib/lighttpd/mod_setenv.so
+usr/local/lib/lighttpd/mod_simple_vhost.so
+usr/local/lib/lighttpd/mod_staticfile.so
+usr/local/lib/lighttpd/mod_uploadprogress.so
+usr/local/lib/lighttpd/mod_usertrack.so
+# 10953
+etc/inc/services/ntpd
+etc/rc.d/ntpd
+usr/local/www/diag_infos_ntpd.php
+usr/local/www/services_ntpd.php
+# 10956
+etc/inc/common/webterminal.php
+etc/webterminal
+usr/local/bin/ttyd
+usr/local/lib/libwebsockets-evlib_uv.so
+usr/local/lib/libwebsockets.a
+usr/local/lib/libwebsockets.so
+usr/local/lib/libwebsockets.so.19
+usr/local/lib/libwebsockets.so.23
+usr/local/www/css/command.css
+usr/local/www/css/webterminal.css
+usr/local/www/fonts
+usr/local/www/images/svg
+usr/local/www/js/command.js
+usr/local/www/js/webterminal.js
+usr/local/www/webterminal.php
+# 10960
+etc/inc/wireguard.inc
+etc/rc.d/wireguard
+usr/bin/wg
+usr/local/www/diag_infos_wireguard.php
+usr/local/www/services_wireguard.php
+usr/local/www/services_wireguard_peer.php
+usr/local/www/services_wireguard_peer_edit.php
+boot/kernel/if_wg.ko
